@@ -1,0 +1,40 @@
+Arthur Ferreira de Melo - 26/10/2026
+
+1. Baixar a imagem
+docker pull docker/welcome-to-docker
+
+2. Iniciar o container
+docker run --detach --name welcome --publish 8080:80 docker/welcome-to-docker
+
+3. Remover o container
+docker rm --force welcome
+
+4. Clonar o projeto
+git clone https://github.com/docker/getting-started-todo-app
+
+5. Entrar na pasta do projeto
+cd getting-started-todo-app
+
+6. Subir a stack com Compose
+docker compose up --build --detach
+
+7. Ver os containers
+docker compose ps
+
+8. Construir a imagem
+docker build --tag SEU_USUARIO/getting-started-todo-app .
+
+9. Iniciar o container da imagem
+docker run --detach --name todo --publish 8080:3000 SEU_USUARIO/getting-started-todo-app
+
+10. Fazer login no Docker Hub
+docker login
+
+11. Enviar a imagem
+docker push SEU_USUARIO/getting-started-todo-app
+
+12. Remover o container
+docker rm --force todo
+
+13. Derrubar a stack
+docker compose down --volumes
