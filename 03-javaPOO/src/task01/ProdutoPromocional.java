@@ -1,5 +1,6 @@
 package task01;
 
+//Task-01 - POO
 public class ProdutoPromocional extends Produto{
     private double desconto;
 
