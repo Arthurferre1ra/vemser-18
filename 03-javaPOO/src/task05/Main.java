@@ -9,7 +9,7 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         Imovel[] imoveis = new Imovel[2];
         int count = 0;
-        while (true) {
+        while (count < imoveis.length) {
             System.out.println("Escolha o tipo de imóvel para cadastrar:");
             System.out.println("1. Casa");
             System.out.println("2. Apartamento");
@@ -19,6 +19,11 @@ public class Main {
 
             if (opcao == 3) {
                 break;
+            }
+
+            if (opcao != 1 && opcao != 2) {
+                System.out.println("Opção inválida.");
+                continue;
             }
 
             System.out.print("Endereço: ");
@@ -35,7 +40,6 @@ public class Main {
                 boolean possuiPiscina = scanner.nextBoolean();
                 imoveis[count++] = new Casa(endereco, areaTotal, valorBaseAluguel, tamanhoQuintal, possuiPiscina);
                 System.out.println("Casa cadastrada com sucesso!");
-                System.out.println("Valor total da locação da casa: R$ " + (valorBaseAluguel + (possuiPiscina ? 500 : 0) + tamanhoQuintal * 2));
                 System.out.println("----------------------------------------");
 
             } else if (opcao == 2) { // Apartamento
@@ -45,12 +49,14 @@ public class Main {
                 double valorCondominio = scanner.nextDouble();
                 imoveis[count++] = new Apartamento(endereco, areaTotal, valorBaseAluguel, numeroAndar, valorCondominio);
                 System.out.println("Apartamento cadastrado com sucesso!");
-                System.out.println("Valor total da locação do apartamento: R$ " + (valorBaseAluguel + valorCondominio));
                 System.out.println("----------------------------------------");
             }
         }
 
-        // Exibir os imóveis cadastrados e calcular o valor total da locação
+        if (count == imoveis.length) {
+            System.out.println("Limite de imóveis cadastrados atingido.");
+        }
+
         for (int i = 0; i < count; i++) {
             System.out.println("Imóvel " + (i + 1) + ":");
             imoveis[i].calcularValorTotalLocacao();

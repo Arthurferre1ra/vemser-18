@@ -28,11 +28,13 @@ public class Casa extends Imovel{
 
     @Override
     public void calcularValorTotalLocacao() {
-        double valorTotal = getValorBaseAluguel();
-        if (possuiPiscina) {
-            valorTotal += 500; // Adiciona um valor fixo se a casa possui piscina
+        double valorTotal = getValorBaseAluguel() * getAreaTotal();
+        valorTotal += getTamanhoQuintal() * 2;
+
+        if (isPossuiPiscina()) {
+            valorTotal += 500;
         }
-        valorTotal += tamanhoQuintal * 2; // Adiciona um valor baseado no tamanho do quintal
+
         System.out.println("Valor total da locação da casa: R$ " + valorTotal);
     }
 }
