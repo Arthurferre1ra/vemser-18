@@ -7,7 +7,7 @@ public class Personagem {
 
     public Personagem(String nome, int vida, int nivel) {
         this.nome = nome;
-        this.vida = vida;
+        setVida(vida);
         this.nivel = nivel;
     }
 
@@ -25,6 +25,10 @@ public class Personagem {
 
     public void setVida(int vida) {
         this.vida = vida;
+        // Garantir que a vida não seja negativa
+        if (this.vida < 0) {
+            this.vida = 0;
+        }
     }
 
     public int getNivel() {
@@ -36,12 +40,13 @@ public class Personagem {
     }
 
     public void receberDano(int dano) {
-        vida -= dano;
-        if (vida < 0) {
-            vida = 0;
-            System.out.println(getNome() + " foi derrotado!");
+        if (dano <= 0 || vida == 0) {
+            return;
         }
 
-
+        setVida(vida - dano);
+        if (vida == 0) {
+            System.out.println(getNome() + " foi derrotado!");
+        }
     }
 }
