@@ -29,7 +29,7 @@ public class Apartamento extends Imovel{
 
     @Override
     public void calcularValorTotalLocacao() {
-        double valorTotal = getValorBaseAluguel() * getAreaTotal() + getValorCondominio();
+        double valorTotal = getValorBaseAluguel() + valorCondominio;
         System.out.println("Valor total da locação do apartamento: R$ " + valorTotal);
     }
 }

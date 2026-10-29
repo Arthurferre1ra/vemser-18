@@ -37,7 +37,6 @@ public class Imovel {
     }
 
     public void calcularValorTotalLocacao() {
-        double valorTotal = valorBaseAluguel * areaTotal;
-        System.out.println("Valor total da locação: R$ " + valorTotal);
+        System.out.println("Valor total da locação: R$ " + valorBaseAluguel);
     }
 }

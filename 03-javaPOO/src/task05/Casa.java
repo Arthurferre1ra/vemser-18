@@ -28,11 +28,9 @@ public class Casa extends Imovel{
 
     @Override
     public void calcularValorTotalLocacao() {
-        double valorTotal = getValorBaseAluguel() * getAreaTotal();
-        valorTotal += getTamanhoQuintal() * 2;
-
+        double valorTotal = getValorBaseAluguel();
         if (isPossuiPiscina()) {
-            valorTotal += 500;
+            valorTotal += getValorBaseAluguel() * 0.1;
         }
 
         System.out.println("Valor total da locação da casa: R$ " + valorTotal);
