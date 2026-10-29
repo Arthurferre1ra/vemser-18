@@ -19,6 +19,9 @@ public class Arqueiro extends Personagem{
 
     @Override
     public void receberDano(int dano) {
+        if (dano <= 0 || getVida() == 0) {
+            return;
+        }
         super.receberDano(dano);
         if (getVida() > 0) {
             System.out.println(getNome() + " recebeu " + dano + " de dano e agora tem " + getVida() + " de vida");

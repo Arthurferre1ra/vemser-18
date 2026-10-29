@@ -18,6 +18,9 @@ public class Guerreiro extends Personagem{
 
     @Override
     public void receberDano(int dano) {
+        if (dano <= 0) {
+            return;
+        }
         int danoReduzido = dano - armadura;
         if (danoReduzido < 0) {
             danoReduzido = 0;

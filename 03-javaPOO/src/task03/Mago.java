@@ -18,6 +18,9 @@ public class Mago extends Personagem{
 
     @Override
     public void receberDano(int dano) {
+        if (dano <= 0 || getVida() == 0) {
+            return;
+        }
         super.receberDano(dano);
         if (getVida() > 0) {
             mana -= 5; // O mago perde mana ao receber dano
