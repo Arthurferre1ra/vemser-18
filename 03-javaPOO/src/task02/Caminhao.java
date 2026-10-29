@@ -27,9 +27,15 @@ public class Caminhao extends Veiculo{
     }
 
     @Override
-    public void calcularImposto() {
-        // Implementação do cálculo de impoosto para caminhões baseado na capacidade de carga e quantidade de eixos
+    public void exibirInformacoes() {
+        super.exibirInformacoes();
+        System.out.println("Capacidade de carga (toneladas): " + capacidadeCargaToneladas);
+        System.out.println("Quantidade de eixos: " + quantidadeEixos);
+    }
+
+    @Override
+    public double calcularImposto() {
         double imposto = getPrecoBase() * 0.2 + (capacidadeCargaToneladas * 100) + (quantidadeEixos * 50);
-        System.out.println("Imposto a ser pago pelo caminhão: " + imposto);
+        return imposto;
     }
 }

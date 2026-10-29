@@ -45,9 +45,14 @@ public class Veiculo {
         this.precoBase = precoBase;
     }
 
-    public void calcularImposto() {
-        // Implementação do cálculo de imposto para veículos
-        double imposto = precoBase * 0.1; // Exemplo de cálculo de imposto
-        System.out.println("Imposto a ser pago: " + imposto);
+    public double calcularImposto() {
+        return precoBase * 0.1;
+    }
+
+    public void exibirInformacoes() {
+        System.out.println("Marca: " + marca);
+        System.out.println("Modelo: " + modelo);
+        System.out.println("Ano de Fabricação: " + anoFabricacao);
+        System.out.println("Preço Base: " + precoBase);
     }
 }

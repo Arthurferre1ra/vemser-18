@@ -27,11 +27,18 @@ public class Carro extends Veiculo{
     }
 
     @Override
-    public void calcularImposto() {
+    public void exibirInformacoes() {
+        super.exibirInformacoes();
+        System.out.println("Quantidade de portas: " + quantidadePortas);
+        System.out.println("Tem ar-condicionado: " + (temArCondicionado ? "sim" : "não"));
+    }
+
+    @Override
+    public double calcularImposto() {
         double imposto = getPrecoBase() * 0.15;
         if (isTemArCondicionado()) {
             imposto += 500.0;
         }
-        System.out.println("Imposto a ser pago pelo carro: " + imposto);
+        return imposto;
     }
 }
