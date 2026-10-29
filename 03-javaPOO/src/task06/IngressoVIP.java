@@ -37,7 +37,7 @@ public class IngressoVIP extends Ingresso{
     public void calcularPrecoFinal() {
         double precoFinal = getPrecoBase() + valorCamarote;
         if (temOpenBar) {
-            precoFinal += 50; // Adiciona um valor fixo para o open bar
+            precoFinal += 50;
         }
         System.out.println("Preço final do ingresso VIP: R$ " + precoFinal);
     }
