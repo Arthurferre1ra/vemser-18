@@ -33,23 +33,27 @@ public class Main {
             System.out.print("Valor base do aluguel: ");
             double valorBaseAluguel = scanner.nextDouble();
 
-            if (opcao == 1) { // Casa
-                System.out.print("Tamanho do quintal (m²): ");
-                double tamanhoQuintal = scanner.nextDouble();
-                System.out.print("Possui piscina? (true/false): ");
-                boolean possuiPiscina = scanner.nextBoolean();
-                imoveis[count++] = new Casa(endereco, areaTotal, valorBaseAluguel, tamanhoQuintal, possuiPiscina);
-                System.out.println("Casa cadastrada com sucesso!");
-                System.out.println("----------------------------------------");
-
-            } else if (opcao == 2) { // Apartamento
-                System.out.print("Número do andar: ");
-                int numeroAndar = scanner.nextInt();
-                System.out.print("Valor do condomínio: ");
-                double valorCondominio = scanner.nextDouble();
-                imoveis[count++] = new Apartamento(endereco, areaTotal, valorBaseAluguel, numeroAndar, valorCondominio);
-                System.out.println("Apartamento cadastrado com sucesso!");
-                System.out.println("----------------------------------------");
+            switch (opcao) {
+                case 1: // Casa
+                    System.out.print("Tamanho do quintal (m²): ");
+                    double tamanhoQuintal = scanner.nextDouble();
+                    System.out.print("Possui piscina? (true/false): ");
+                    boolean possuiPiscina = scanner.nextBoolean();
+                    imoveis[count++] = new Casa(endereco, areaTotal, valorBaseAluguel, tamanhoQuintal, possuiPiscina);
+                    System.out.println("Casa cadastrada com sucesso!");
+                    System.out.println("----------------------------------------");
+                    break;
+                case 2: // Apartamento
+                    System.out.print("Número do andar: ");
+                    int numeroAndar = scanner.nextInt();
+                    System.out.print("Valor do condomínio: ");
+                    double valorCondominio = scanner.nextDouble();
+                    imoveis[count++] = new Apartamento(endereco, areaTotal, valorBaseAluguel, numeroAndar, valorCondominio);
+                    System.out.println("Apartamento cadastrado com sucesso!");
+                    System.out.println("----------------------------------------");
+                    break;
+                default:
+                    System.out.println("Opção inválida.");
             }
         }
 
