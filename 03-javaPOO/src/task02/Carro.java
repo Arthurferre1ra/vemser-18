@@ -28,8 +28,10 @@ public class Carro extends Veiculo{
 
     @Override
     public void calcularImposto() {
-        // Implementação do cálculo de imposto para carros
         double imposto = getPrecoBase() * 0.15;
+        if (isTemArCondicionado()) {
+            imposto += 500.0;
+        }
         System.out.println("Imposto a ser pago pelo carro: " + imposto);
     }
 }
