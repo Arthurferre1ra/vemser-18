@@ -9,7 +9,7 @@ public class Main {
 
         for (int i = 0; i < veiculos.length; i++) {
             System.out.println("Digite o tipo de veículo (carro/caminhao):");
-            String tipoVeiculo = scanner.nextLine().trim().toLowerCase();
+            String tipoVeiculo = scanner.nextLine();
             boolean tipoValido;
 
             switch (tipoVeiculo) {
