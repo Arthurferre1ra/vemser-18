@@ -29,8 +29,7 @@ public class ProdutoFisico extends Produto{
     }
 
     @Override
-    public void calcularPrecoFinal() {
-        double precoFinal = getPrecoBase() + (peso * taxaFrete);
-        System.out.println("Preço final do produto físico " + getNome() + ": R$ " + precoFinal);
+    public double calcularPrecoFinal() {
+        return getPrecoBase() + (peso * taxaFrete);
     }
 }

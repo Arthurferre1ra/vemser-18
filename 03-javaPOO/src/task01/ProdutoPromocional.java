@@ -18,8 +18,7 @@ public class ProdutoPromocional extends Produto{
     }
 
     @Override
-    public void calcularPrecoFinal() {
-        double precoFinal = getPrecoBase() - (getPrecoBase() * desconto);
-        System.out.println("Preço final do produto promocional " + getNome() + ": R$ " + precoFinal);
+    public double calcularPrecoFinal() {
+        return getPrecoBase() - (getPrecoBase() * desconto);
     }
 }

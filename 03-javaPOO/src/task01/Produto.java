@@ -26,7 +26,7 @@ public class Produto {
         this.precoBase = precoBase;
     }
 
-    public void calcularPrecoFinal() {
-        // Método a ser implementado nas subclasses
+    public double calcularPrecoFinal() {
+        return precoBase;
     }
 }

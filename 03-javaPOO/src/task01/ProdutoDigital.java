@@ -18,8 +18,7 @@ public class ProdutoDigital extends Produto{
     }
 
     @Override
-    public void calcularPrecoFinal() {
-        double precoFinal = getPrecoBase() + (tamanhoArquivoMB * 0.1); // Exemplo de cálculo
-        System.out.println("Preço final do produto digital " + getNome() + ": R$ " + precoFinal);
+    public double calcularPrecoFinal() {
+        return getPrecoBase() + (tamanhoArquivoMB * 0.1);
     }
 }
