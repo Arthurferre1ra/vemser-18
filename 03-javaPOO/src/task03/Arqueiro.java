@@ -17,6 +17,17 @@ public class Arqueiro extends Personagem{
         this.acertoCritico = acertoCritico;
     }
 
+    public void atacar(Personagem alvo) {
+        int dano = 10 + (getNivel() * 2); // Dano base do ataque
+        if (acertoCritico) {
+            dano *= 2; // Dano crítico
+            System.out.println(getNome() + " realizou um ataque crítico em " + alvo.getNome() + " causando " + dano + " de dano");
+        } else {
+            System.out.println(getNome() + " atacou " + alvo.getNome() + " causando " + dano + " de dano");
+        }
+        alvo.receberDano(dano);
+    }
+
     @Override
     public void receberDano(int dano) {
         if (dano <= 0 || getVida() == 0) {
@@ -29,9 +40,9 @@ public class Arqueiro extends Personagem{
     }
 
     public void ataqueEspecial(Personagem alvo) {
-        int dano = 15 + (getNivel() * 2); // Dano base do ataque especial
+        int dano = 15 + (getNivel() * 2);
         if (acertoCritico) {
-            dano *= 2; // Dano crítico
+            dano *= 2;
             System.out.println(getNome() + " realizou um ataque crítico em " + alvo.getNome() + " causando " + dano + " de dano");
         } else {
             System.out.println(getNome() + " realizou um ataque especial em " + alvo.getNome() + " causando " + dano + " de dano");
