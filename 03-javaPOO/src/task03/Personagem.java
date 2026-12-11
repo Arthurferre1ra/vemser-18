@@ -39,6 +39,12 @@ public class Personagem {
         this.nivel = nivel;
     }
 
+    public void atacar(Personagem alvo) {
+        int dano = 10 + (nivel * 2); // Dano base do ataque
+        System.out.println(nome + " atacou " + alvo.getNome() + " causando " + dano + " de dano");
+        alvo.receberDano(dano);
+    }
+
     public void receberDano(int dano) {
         if (dano <= 0 || vida == 0) {
             return;
