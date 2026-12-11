@@ -3,12 +3,11 @@
   const escalaMinima = 0.9;
   const escalaMaxima = 1.3;
   const incremento = 0.1;
-  let escalaFonte = Number.parseFloat(localStorage.getItem('vivabem-escala-fonte')) || 1;
+  let escalaFonte = 1;
 
   function atualizarEscala() {
     escalaFonte = Math.min(escalaMaxima, Math.max(escalaMinima, escalaFonte));
     raiz.style.setProperty('--escala-fonte', escalaFonte.toFixed(1));
-    localStorage.setItem('vivabem-escala-fonte', escalaFonte.toFixed(1));
   }
 
   atualizarEscala();
@@ -20,14 +19,12 @@
   });
 
   const botaoContraste = document.querySelector('[data-contraste]');
-  const contrasteSalvo = localStorage.getItem('vivabem-alto-contraste') === 'true';
-  document.body.classList.toggle('alto-contraste', contrasteSalvo);
+  document.body.classList.remove('alto-contraste');
   if (botaoContraste) {
-    botaoContraste.setAttribute('aria-pressed', String(contrasteSalvo));
+    botaoContraste.setAttribute('aria-pressed', 'false');
     botaoContraste.addEventListener('click', () => {
       const contrasteAtivo = document.body.classList.toggle('alto-contraste');
       botaoContraste.setAttribute('aria-pressed', String(contrasteAtivo));
-      localStorage.setItem('vivabem-alto-contraste', String(contrasteAtivo));
     });
   }
 
