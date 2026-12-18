@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore informações e artigos da Wikipédia sobre Machado de Assis, Fiódor Dostoiévski e William Shakespeare."
+    />
+    <meta name="theme-color" content="#f4f5f1" />
+    <title>Índice Aberto — Literatura clássica</title>
+    <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="Índice Aberto — início">
+          <span class="brand-mark" aria-hidden="true">[í]</span>
+          <span>índice<span class="brand-light">aberto</span></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a href="#autores">Autores</a>
+          <a href="#explorar">Explorar a Wikipédia</a>
+          <button type="button" class="contrast-toggle" id="btn-contraste" aria-pressed="false">
+            Alto contraste
+          </button>
+          <a
+            class="whatsapp-link"
+            id="link-whatsapp"
+            href="https://wa.me/5551999999999?text=Ol%C3%A1!%20Vim%20pelo%20%C3%8Dndice%20Aberto%20e%20gostaria%20de%20falar%20sobre%20literatura."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp <span aria-hidden="true">↗</span>
+            <span class="sr-only">(abre em nova aba)</span>
+          </a>
+          <a class="nav-source" href="https://pt.wikipedia.org/" target="_blank" rel="noopener noreferrer">
+            Wikipédia <span aria-hidden="true">↗</span>
+            <span class="sr-only">(abre em nova aba)</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <section class="intro" id="inicio" aria-labelledby="titulo-principal">
+        <div class="container intro-inner">
+          <div class="intro-copy">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> CADERNO DE LEITURA / 001</p>
+            <h1 id="titulo-principal">Autores que <span>atravessam</span> o tempo.</h1>
+            <p class="intro-description">
+              Um ponto de partida para descobrir vidas, obras e ideias de três nomes centrais da literatura clássica.
+            </p>
+            <a class="text-link" href="#autores">Conheça os autores <span aria-hidden="true">↓</span></a>
+          </div>
+          <aside class="intro-note" aria-label="Sobre este projeto">
+            <span class="note-label">NOTA DE LEITURA</span>
+            <p>Informações biográficas e artigos vêm da Wikipédia. Os cartões são atualizados ao consultar a API.</p>
+            <span class="note-index" aria-hidden="true">W/01</span>
+          </aside>
+        </div>
+        <div class="intro-rule" aria-hidden="true"><span>BRASIL</span><span>RÚSSIA</span><span>INGLATERRA</span></div>
+      </section>
+
+      <section class="authors-section container" id="autores" aria-labelledby="autores-titulo">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">TRÊS PERCURSOS, MUITAS LEITURAS</p>
+            <h2 id="autores-titulo">Escolha um autor</h2>
+          </div>
+          <p class="section-aside">Selecione um nome para consultar os dados associados ao artigo na Wikipédia.</p>
+        </div>
+
+        <div class="author-grid" id="lista-autores" aria-label="Autores clássicos disponíveis">
+          <article class="author-card author-card-machado" id="autor-machado" data-wiki-title="Machado de Assis" data-wiki-language="pt-br">
+            <div class="card-topline"><span>BR / 1839—1908</span><span class="card-symbol" aria-hidden="true">01</span></div>
+            <div class="author-monogram" id="imagem-machado" aria-hidden="true">MA</div>
+            <div class="author-info">
+              <p class="author-origin">RIO DE JANEIRO, BRASIL</p>
+              <h3 id="titulo-machado">Machado de Assis</h3>
+              <p class="author-summary" id="resumo-machado" aria-live="polite" aria-atomic="true">O resumo biográfico da Wikipédia será carregado aqui.</p>
+              <a class="card-link" id="link-machado" href="https://pt.wikipedia.org/wiki/Machado_de_Assis" target="_blank" rel="noopener noreferrer">
+                Abrir artigo <span aria-hidden="true">↗</span><span class="sr-only"> sobre Machado de Assis na Wikipédia (abre em nova aba)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="author-card author-card-dosto" id="autor-dostoievski" data-wiki-title="Fiódor Dostoiévski" data-wiki-language="pt-br">
+            <div class="card-topline"><span>RU / 1821—1881</span><span class="card-symbol" aria-hidden="true">02</span></div>
+            <div class="author-monogram" id="imagem-dostoievski" aria-hidden="true">FD</div>
+            <div class="author-info">
+              <p class="author-origin">MOSCOU, RÚSSIA</p>
+              <h3 id="titulo-dostoievski">Fiódor Dostoiévski</h3>
+              <p class="author-summary" id="resumo-dostoievski" aria-live="polite" aria-atomic="true">O resumo biográfico da Wikipédia será carregado aqui.</p>
+              <a class="card-link" id="link-dostoievski" href="https://pt.wikipedia.org/wiki/Fiódor_Dostoiévski" target="_blank" rel="noopener noreferrer">
+                Abrir artigo <span aria-hidden="true">↗</span><span class="sr-only"> sobre Fiódor Dostoiévski na Wikipédia (abre em nova aba)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="author-card author-card-shakespeare" id="autor-shakespeare" data-wiki-title="William Shakespeare" data-wiki-language="pt-br">
+            <div class="card-topline"><span>EN / 1564—1616</span><span class="card-symbol" aria-hidden="true">03</span></div>
+            <div class="author-monogram" id="imagem-shakespeare" aria-hidden="true">WS</div>
+            <div class="author-info">
+              <p class="author-origin">STRATFORD-UPON-AVON, INGLATERRA</p>
+              <h3 id="titulo-shakespeare">William Shakespeare</h3>
+              <p class="author-summary" id="resumo-shakespeare" aria-live="polite" aria-atomic="true">O resumo biográfico da Wikipédia será carregado aqui.</p>
+              <a class="card-link" id="link-shakespeare" href="https://pt.wikipedia.org/wiki/William_Shakespeare" target="_blank" rel="noopener noreferrer">
+                Abrir artigo <span aria-hidden="true">↗</span><span class="sr-only"> sobre William Shakespeare na Wikipédia (abre em nova aba)</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="explore-section" id="explorar" aria-labelledby="explorar-titulo">
+        <div class="container explore-layout">
+          <div class="explore-intro">
+            <p class="eyebrow">CONSULTA AO ACERVO</p>
+            <h2 id="explorar-titulo">Encontre um artigo</h2>
+            <p>Pesquise por autor, obra ou assunto. Os resultados aparecerão aqui quando a busca estiver conectada à API.</p>
+            <div class="api-label"><span aria-hidden="true">●</span> FONTE: WIKIPÉDIA EM PORTUGUÊS</div>
+          </div>
+
+          <div class="search-panel">
+            <form class="search-form" id="form-busca-wikipedia" role="search" aria-label="Buscar artigos na Wikipédia">
+              <label for="termo-busca">O que você quer descobrir?</label>
+              <div class="search-controls">
+                <input
+                  id="termo-busca"
+                  name="srsearch"
+                  type="search"
+                  placeholder="Ex.: Dom Casmurro"
+                  autocomplete="off"
+                  aria-describedby="ajuda-busca"
+                />
+                <button class="search-button" id="btn-buscar" type="submit">
+                  Buscar <span aria-hidden="true">↗</span>
+                </button>
+              </div>
+              <p class="field-help" id="ajuda-busca">Experimente o nome de um autor ou o título de uma obra.</p>
+              <input type="hidden" id="idioma-wikipedia" name="language" value="pt-BR" />
+            </form>
+
+            <div class="search-suggestions" aria-label="Sugestões de busca">
+              <span>COMECE POR</span>
+              <button type="button" data-termo-busca="Dom Casmurro">Dom Casmurro</button>
+              <button type="button" data-termo-busca="Crime e Castigo">Crime e Castigo</button>
+              <button type="button" data-termo-busca="Hamlet">Hamlet</button>
+            </div>
+
+            <section class="results-area" id="area-resultados" aria-labelledby="resultados-titulo">
+              <div class="results-heading">
+                <h3 id="resultados-titulo">Resultados da consulta</h3>
+                <span class="result-count" id="contagem-resultados">—</span>
+              </div>
+              <p class="results-hint" id="status-busca" role="status" aria-live="polite" aria-atomic="true">
+                Carregando os dados dos autores. Faça uma busca para ver outros artigos.
+              </p>
+              <ol class="results-list" id="lista-resultados" aria-label="Artigos encontrados na Wikipédia"></ol>
+              <div class="pagination" id="paginacao-resultados" aria-label="Navegação entre resultados">
+                <button class="load-more" id="btn-carregar-mais" type="button" hidden>Carregar mais resultados</button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">[í]</span><span>índice<span class="brand-light">aberto</span></span></a>
+        <p>Projeto de estudo · Conteúdo consultado na <a href="https://pt.wikipedia.org/" target="_blank" rel="noopener noreferrer">Wikipédia</a>.</p>
+        <a class="whatsapp-footer" href="https://wa.me/5551999999999?text=Ol%C3%A1!%20Vim%20pelo%20%C3%8Dndice%20Aberto%20e%20gostaria%20de%20falar%20sobre%20literatura." target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp ↗</a>
+        <a class="back-top" href="#inicio">Voltar ao início ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
